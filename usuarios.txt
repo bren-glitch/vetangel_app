@@ -1,0 +1,17 @@
+hamburguesa
+mongodb+srv://<db_username>:<db_password>@cluster0.znpr9ou.mongodb.net/
+
+
+admin@vetangel.com
+admin123
+
+cliente@vetangel.com
+cliente123
+
+bren@gmail.com
+cliente124
+
+auditor@vetangel.com
+auditor123
+
+flutter run -d chrome
