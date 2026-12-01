@@ -7,9 +7,9 @@ class AuthService {
   // Esta línea detecta si estás en Chrome o en un celular/emulador
   static String get baseUrl {
     if (kIsWeb) {
-      return 'http://localhost:3000/api/auth'; // Para Chrome
+      return 'https://vetangel-api.onrender.com/api/auth'; // Para Chrome
     } else {
-      return 'http://10.0.2.2:3000/api/auth'; // Para Android/Emulador
+      return 'https://vetangel-api.onrender.com/api/auth'; // Para Android/Emulador
     }
   }
 

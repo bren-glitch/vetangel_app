@@ -207,8 +207,8 @@ class CarritoPage extends StatelessWidget {
                           // --- LÓGICA NUEVA PARA GUARDAR EN MONGO Y VACIAR ---
                           onPressed: () async {
                             String baseUrl = kIsWeb
-                                ? 'http://localhost:3000/api/carts'
-                                : 'http://10.0.2.2:3000/api/carts';
+                                ? 'https://vetangel-api.onrender.com/api/carts'
+                                : 'https://vetangel-api.onrender.com/api/carts';
 
                             try {
                               await http.post(

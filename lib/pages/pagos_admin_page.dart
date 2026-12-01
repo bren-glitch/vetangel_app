@@ -18,8 +18,8 @@ class _PagosAdminPageState extends State<PagosAdminPage> {
   DateTime _fechaSeleccionada = DateTime.now();
 
   String get baseUrl => kIsWeb
-      ? 'http://localhost:3000/api/carts'
-      : 'http://10.0.2.2:3000/api/carts';
+      ? 'https://vetangel-api.onrender.com/api/carts'
+      : 'https://vetangel-api.onrender.com/api/carts';
 
   @override
   void initState() {

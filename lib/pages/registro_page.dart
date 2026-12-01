@@ -17,8 +17,8 @@ class _RegistroPageState extends State<RegistroPage> {
   bool _isLoading = false;
 
   String get baseUrl => kIsWeb
-      ? 'http://localhost:3000/api/auth'
-      : 'http://10.0.2.2:3000/api/auth';
+      ? 'https://vetangel-api.onrender.com/api/auth'
+      : 'https://vetangel-api.onrender.com/api/auth';
 
   Future<void> _registrar() async {
     if (_nombreController.text.isEmpty ||

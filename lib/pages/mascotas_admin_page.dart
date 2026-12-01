@@ -17,8 +17,8 @@ class _MascotasAdminPageState extends State<MascotasAdminPage> {
   bool _isLoading = true;
 
   String get baseUrl => kIsWeb
-      ? 'http://localhost:3000/api/mascotas'
-      : 'http://10.0.2.2:3000/api/mascotas';
+      ? 'https://vetangel-api.onrender.com/api/mascotas'
+      : 'https://vetangel-api.onrender.com/api/mascotas';
 
   @override
   void initState() {

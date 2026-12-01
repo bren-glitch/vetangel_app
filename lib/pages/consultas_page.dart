@@ -19,8 +19,8 @@ class _ConsultasPageState extends State<ConsultasPage> {
   String _busqueda = '';
 
   String get baseUrl => kIsWeb
-      ? 'http://localhost:3000/api/consultas'
-      : 'http://10.0.2.2:3000/api/consultas';
+      ? 'https://vetangel-api.onrender.com/api/consultas'
+      : 'https://vetangel-api.onrender.com/api/consultas';
 
   @override
   void initState() {

@@ -185,8 +185,8 @@ class _DashboardContenidoState extends State<_DashboardContenido> {
   bool _isLoading = true;
 
   String get baseUrl => kIsWeb
-      ? 'http://localhost:3000/api/auth/stats'
-      : 'http://10.0.2.2:3000/api/auth/stats';
+      ? 'https://vetangel-api.onrender.com/api/auth/stats'
+      : 'https://vetangel-api.onrender.com/api/auth/stats';
 
   @override
   void initState() {

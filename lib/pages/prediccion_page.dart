@@ -21,14 +21,14 @@ class _PrediccionPageState extends State<PrediccionPage> {
   String _nombreCliente = '';
 
   String get mascotasUrl => kIsWeb
-      ? 'http://localhost:3000/api/mascotas'
-      : 'http://10.0.2.2:3000/api/mascotas';
+      ? 'https://vetangel-api.onrender.com/api/mascotas'
+      : 'https://vetangel-api.onrender.com/api/mascotas';
   String get iaUrl => kIsWeb
-      ? 'http://localhost:3000/api/ml/recomendar-diagnostico'
-      : 'http://10.0.2.2:3000/api/ml/recomendar-diagnostico';
+      ? 'https://vetangel-api.onrender.com/api/ml/recomendar-diagnostico'
+      : 'https://vetangel-api.onrender.com/api/ml/recomendar-diagnostico';
   String get consultaUrl => kIsWeb
-      ? 'http://localhost:3000/api/consultas/ultima-consulta'
-      : 'http://10.0.2.2:3000/api/consultas/ultima-consulta';
+      ? 'https://vetangel-api.onrender.com/api/consultas/ultima-consulta'
+      : 'https://vetangel-api.onrender.com/api/consultas/ultima-consulta';
 
   @override
   void initState() {

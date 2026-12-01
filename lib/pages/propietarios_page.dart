@@ -19,7 +19,7 @@ class _PropietariosPageState extends State<PropietariosPage> {
   String _busqueda = '';
 
   String get baseUrl =>
-      kIsWeb ? 'http://localhost:3000/api' : 'http://10.0.2.2:3000/api';
+      kIsWeb ? 'https://vetangel-api.onrender.com/api' : 'https://vetangel-api.onrender.com/api';
 
   @override
   void initState() {

@@ -18,8 +18,8 @@ class _FormularioProductoState extends State<FormularioProducto> {
   final _imagenController = TextEditingController();
 
   String get baseUrl => kIsWeb
-      ? 'http://localhost:3000/api/products'
-      : 'http://10.0.2.2:3000/api/products';
+      ? 'https://vetangel-api.onrender.com/api/products'
+      : 'https://vetangel-api.onrender.com/api/products';
 
   @override
   void initState() {

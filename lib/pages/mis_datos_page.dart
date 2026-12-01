@@ -22,8 +22,8 @@ class _MisDatosPageState extends State<MisDatosPage> {
   String _idUsuario = '';
 
   String get baseUrl => kIsWeb
-      ? 'http://localhost:3000/api/auth/users'
-      : 'http://10.0.2.2:3000/api/auth/users';
+      ? 'https://vetangel-api.onrender.com/api/auth/users'
+      : 'https://vetangel-api.onrender.com/api/auth/users';
 
   @override
   void initState() {

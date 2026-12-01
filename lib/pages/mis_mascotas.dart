@@ -19,8 +19,8 @@ class _MisMascotasState extends State<MisMascotas> {
   String _nombreCliente = '';
 
   String get baseUrl => kIsWeb
-      ? 'http://localhost:3000/api/mascotas'
-      : 'http://10.0.2.2:3000/api/mascotas';
+      ? 'https://vetangel-api.onrender.com/api/mascotas'
+      : 'https://vetangel-api.onrender.com/api/mascotas';
 
   @override
   void initState() {

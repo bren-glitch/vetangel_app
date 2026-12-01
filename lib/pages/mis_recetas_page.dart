@@ -19,8 +19,8 @@ class _MisRecetasPageState extends State<MisRecetasPage> {
   bool _buscado = false;
 
   String get baseUrl => kIsWeb
-      ? 'http://localhost:3000/api/consultas/mis-recetas'
-      : 'http://10.0.2.2:3000/api/consultas/mis-recetas';
+      ? 'https://vetangel-api.onrender.com/api/consultas/mis-recetas'
+      : 'https://vetangel-api.onrender.com/api/consultas/mis-recetas';
 
   Future<void> _buscarRecetas() async {
     if (_nombreController.text.isEmpty) return;

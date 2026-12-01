@@ -9,8 +9,8 @@ class ProductoViewModel extends ChangeNotifier {
 
   // La misma lógica de URL para Web y Android
   String get baseUrl => kIsWeb
-      ? 'http://localhost:3000/api/products'
-      : 'http://10.0.2.2:3000/api/products';
+      ? 'https://vetangel-api.onrender.com/api/products'
+      : 'https://vetangel-api.onrender.com/api/products';
 
   Future<void> cargarProductos() async {
     isLoading = true;

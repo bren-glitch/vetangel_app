@@ -21,8 +21,8 @@ class _RecomendacionesPageState extends State<RecomendacionesPage> {
   bool _isLoading = true;
 
   String get baseUrl => kIsWeb
-      ? 'http://localhost:3000/api/ml/recomendar-diagnostico'
-      : 'http://10.0.2.2:3000/api/ml/recomendar-diagnostico';
+      ? 'https://vetangel-api.onrender.com/api/ml/recomendar-diagnostico'
+      : 'https://vetangel-api.onrender.com/api/ml/recomendar-diagnostico';
 
   @override
   void initState() {

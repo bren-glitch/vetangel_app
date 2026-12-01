@@ -18,8 +18,8 @@ class CatalogoPage extends StatefulWidget {
 
 class _CatalogoPageState extends State<CatalogoPage> {
   String get baseUrl => kIsWeb
-      ? 'http://localhost:3000/api/products'
-      : 'http://10.0.2.2:3000/api/products';
+      ? 'https://vetangel-api.onrender.com/api/products'
+      : 'https://vetangel-api.onrender.com/api/products';
 
   @override
   void initState() {

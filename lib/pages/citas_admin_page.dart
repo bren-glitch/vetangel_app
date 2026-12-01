@@ -18,8 +18,8 @@ class _CitasAdminPageState extends State<CitasAdminPage> {
   DateTime _fechaSeleccionada = DateTime.now();
 
   String get baseUrl => kIsWeb
-      ? 'http://localhost:3000/api/citas'
-      : 'http://10.0.2.2:3000/api/citas';
+      ? 'https://vetangel-api.onrender.com/api/citas'
+      : 'https://vetangel-api.onrender.com/api/citas';
 
   @override
   void initState() {
